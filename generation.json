@@ -1,0 +1,31 @@
+{
+  "product": "Tanda Justa",
+  "initial_author": "GPT-6.2 Sol mediante un subagente de Codex",
+  "review": "Codex",
+  "files": [
+    {
+      "file": "domain.js",
+      "model": "gpt-6.2-sol",
+      "engine": "Codex subagent",
+      "at": "2026-12-31T09:09:50.455916+00:00",
+      "first_source_sha256": "4a24e158f7f0b288a52660208a45342600cfda3bf784918a2671501a30cd6e2c",
+      "integrated_sha256": "febc8872253940ac32129ae26e85ebc13e700f57a16157841706cfff6a4407c6"
+    },
+    {
+      "file": "Product.js",
+      "model": "gpt-6.2-sol",
+      "engine": "Codex subagent",
+      "at": "2026-12-31T09:10:37.810535+00:00",
+      "first_source_sha256": "e8b90c467b3315e85a97d0fc79241340f520b048c7144396c7d13f26c32e84d5",
+      "integrated_sha256": "d12ce7c17422bd6c4700038298f439cfd721aa48b51dde9ae09b12e4e1a11891"
+    },
+    {
+      "file": "tests/domain.test.js",
+      "model": "gpt-6.2-sol",
+      "engine": "Codex subagent",
+      "at": "2026-12-31T09:09:50.457774+00:00",
+      "first_source_sha256": "e28de1c775a7835b51daca3de2587c08067a85048b8e305447e1350cdb3c48c3",
+      "integrated_sha256": "cdfcc17e429e6a6bf4e4463d2dee2a96e381a967d4f5a1e1fd3666f4088fa8e3"
+    }
+  ]
+}
